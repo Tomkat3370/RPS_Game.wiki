@@ -41,8 +41,9 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Added images to match players choice.
+2. Add a class to contain all choices.
+3. When two people playing, the player's choices are visible to one another.
+4. Extend the game to include "lizard" and "Spock" options
+5. Added option to play either 2 humans or 1 human and 1 computer.
+6. Added a gameplay guide.
