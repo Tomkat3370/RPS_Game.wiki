@@ -40,51 +40,48 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | Initial Run Test | Run | Game opens and runs | Game opens and runs |  |    
-| 02a | Initial Exits Test | "go forward" | move into frontal lobe | move into frontal lobe | description needs adjusting to be more user friendly|
-| 02b | Initial Exits Test | "go left" | move into writing centre | move into writing centre | description needs adjusting to be more user friendly|
-| 02c | Initial Exits Test | "go forward" | "There is no door!" message | "There is no door!" message  | | 
-| 02d | Initial Exits Test | enter nothing | "I don't know what you mean..." UNKNOWN command print | "I don't know what you mean..." UNKNOWN command print  | | 
-| 02e | Initial Exits Test | "go backwards" | move back into frontal lobe | "There is no door!" message  | initialise exits from rooms backwards | 
-| 03a | Test entry to Parietal Lobe | "go left" | Parietal lobe description | Parietal lobe description  | description needs to be more user friendly|
-| 03b | Test entry to Taste Centre | "go left" | Parietal lobe description | Parietal lobe description |  |
-| 03c | Test entry to Touch Centre | "go forward" | Touch Centre description | Touch Centre description |  |
-| 03d | Test entry to Puzzle Centre | "go right" | Puzzle Centre description | Puzzle Centre description |  |
-| 03e | Test exit to Intracranial Space | "go back" | Intracranial Space description | Intracranial Space description |  |
-| 03f | Test entry to Concentration Centre | "go forward" | Concentration Centre description | Concentration Centre description |  |
-| 03g | Test entry to Olfactory Centre | "go right" | Olfactory Centre description | Olfactory Centre description |  |
-| 03h | Test entry to Temporal Lobe | "go right" | Temporal Lobe description | Temporal Lobe description |  |
-| 03i | Test entry to Memory Centre | "go left" | Memory Centre description | Memory Centre description |  |
-| 03j | Test entry to Music Centre | "go right" | Music Centre description | Music Centre description |  |
-| 03k | Test entry to Hearing Centre | "go forward" | Hearing Centre description | Hearing Centre description |  |
-| 03l | Test entry to Occipital Lobe | "go up" | Occipital Lobe description | Occipital Lobe description |  |
-| 03m | Test entry to Reading Centre | "go right" | Reading Centre description | Reading Centre description |  |
-| 03n | Test entry to Vision Centre | "go left" | Vision Centre description | Vision Centre description |  |
-| 03o | Test entry to Cerebellum | "go down" | Cerebellum description | Cerebellum description | message needed to tell user won game |
-| 04 | Items set in rooms | enter any room and "look" | Item is found | Item is found | multiple items cannot be found in one room |
-| 04a | Items set in rooms | enter any room and "look" | Item is found | Item is found | collect method not working |
-| 05a | Collect command | "collect" | message confirming collection of 'item' | message confirming collect command executed missing item | fix collect method |
-| 05b | Exchange command | "exchange" | remove tokens from inventory and replace with key | game does not recognise command | simplify game, not enough time |
-| 06 | Item removed from room after collected | "collect" | add item to inventory and remove from room | StackOverflowError | fix remove item coding |
-| 07 | StackOverflowError fixed | "collect" | 'item' added to inventory and removed from room | item collected all messages none existent | solve missing messages and add player statistics |
-| 08 | Collect command issues | "collect" | 'item' added to inventory and removed from room | "no Item available to collect" message regardless of item availability | fix collect method!!!! |
-| 09a | Collect command adjusted | "collect" | 'item' added to inventory and removed from room | "There is nothing here!" message | moving on, or laptop goes out the window |
-|09b | Quit command | "quit" | finish the game | game finished | faaabulous darling!!!!! something works!!! |
-| 10 | Collect command Testing | "collect 'item'"| Item added to inventory, message to confirm | Exception in thread...| fix rucksack|
-| 11 | Remove Item method and Collect Command work together | "collect 'item'" / "look" | nothing found on second look after item collected | nothing found on second look after item collected | |
-| 12a | Test Inventory command | "inventory" | message "Your rucksack contains: 'items'" | "Your rucksack contains[] "| fix coding issues |
-| 12b | Test Player Statistics updating | any command | players energy to decrease and score to increase | players energy to decrease and score to increase |  |
-| 13 | Test drop item and inventory | | evidence of drop item and inventory functioning | testing failed to print | will double-check files are valid in the future |
-| 14a | Player statistics appear upon Run | Run | Player Statistics appear after welcome message | Player Statistics appear after welcome message | |
-| 14b | Inventory prints | "inventory" | message "You are carrying: 'item'" | message "You are carrying: 'item'" | coding moved from rucksack to player, rucksack class deleted |
-| 15a | Items affect players statistics | "collect 'item'" | player statics change dependent on the item | player statics change dependent on the item | need a separate method to make this clear to users |
-| 15b | Game Over due to lack of energy |  | game ends when player runs out of energy | "Game Over!!" message appears, can continue playing despite negative energy | need to alter game, play method |
-| 16 | evidence of inventory printing | "inventory" | You are carrying: 'items' |  You are carrying: 'items' | doesn't remove item after "use" command |
-| 17 | Use command | "use" | player statistics change accordingly and item removed from inventory | player statistics change accordingly and item removed from inventory | |
-| 18a | can lose game | play the game | game ends when player runs out of energy | game ends when player runs out of energy | final score also printed |
-| 18b | Help command | "help" | print current position, goal, exits and player statistics | print current position, goal, exits and player statistics  | errors and repetition in print need to be altered/fixed |
-| 19 | help print errors | "help" | print current position, goal, exits and player statistics | jargon printed alongside exits | remove second print of available exits |
-| 20 | Help problems resolved | "help" | print current position, goal, exits and player statistics |print current position, goal, exits and player statistics |  |
+| 01  |  | |  |  |  |    
+| 02a | |  |  |  | |
+| 02b |  |  |  | | |
+| 02c | || | | | 
+| 02d |  | |  |   | | 
+| 02e | | |  |  | | 
+| 03a |  | |  |  | |
+| 03b | |  | ||  |
+| 03c | |  | |  |  |
+| 03d |  | |  |  |  |
+| 03e |  | |  |  |  |
+| 03f | | | | |  |
+| 03g |  | || |  |
+| 03h || |  | |  |
+| 03i |  | |  |  |  |
+| 03j | |  | | |  |
+| 03k || |  | |  |
+| 03l | | | |  |  |
+| 03m | | |  | | |  |  |  |
+| 04a |  |  |  | |  |
+| 05a |  |  | | |  |
+| 05b | |  |  |  |  |
+| 06 |  || |  | |
+| 07 | | |  ||  |
+| 08 ||  | |  |  |
+| 09a |  |  |  |  | |
+|09b |  ||  |  |  |
+| 10 || | | | |
+| 11 ||  | |  | |
+| 12a |  |  |  ||  |
+| 12b | |  |  |  |  |
+| 13 |  | |  |  |  |
+| 14a | || |  | |
+| 14b |  | | |  |  |
+| 15a |  | |  | |
+| 15b | |  |  | | |
+| 16 |  | | |  | |
+| 17 |  | |  |  | |
+| 18a ||  |  | |  |
+| 18b | || |  | |
+| 19 ||  | |  |  |
+| 20 |  |  |  ||  |
 
 ![Test Evidence]
 [Test 1.]()
