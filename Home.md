@@ -40,7 +40,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01  |  | |  |  |  |    
+| 01  | to check if it runs | |  |  |  |    
 | 02a | |  |  |  | |
 | 02b |  |  |  | | |
 | 02c | || | | | 
