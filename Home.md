@@ -97,7 +97,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 [Test 10.]()
 [Test 11.]()
 [Test 12.]()
-[Test 13.](https://github.com/Tomkat3370/RPS_Game/commit/5648920302c09dc62da97567f4ef4393bc6a4856#diff-fcf4af0c18bfb5e53ba61245f5f3b870bbdd09f42cf4e2bb24cfbc0585f90edf)
+[Test 13.]()
 [Test 14.]()
 [Test 15.]()
 [Test 16.]()
