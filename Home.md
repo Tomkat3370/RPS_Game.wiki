@@ -33,86 +33,15 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
-## Game Testing
-### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
-## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|    
-| 01  | to check if it runs | |  |  |  |    
-| 02a | |  |  |  | |
-| 02b |  |  |  | | |
-| 02c | || | | | 
-| 02d |  | |  |   | | 
-| 02e | | |  |  | | 
-| 03a |  | |  |  | |
-| 03b | |  | ||  |
-| 03c | |  | |  |  |
-| 03d |  | |  |  |  |
-| 03e |  | |  |  |  |
-| 03f | | | | |  |
-| 03g |  | || |  |
-| 03h || |  | |  |
-| 03i |  | |  |  |  |
-| 03j | |  | | |  |
-| 03k || |  | |  |
-| 03l | | | |  |  |
-| 03m | | |  | | |  |  |  |
-| 04a |  |  |  | |  |
-| 05a |  |  | | |  |
-| 05b | |  |  |  |  |
-| 06 |  || |  | |
-| 07 | | |  ||  |
-| 08 ||  | |  |  |
-| 09a |  |  |  |  | |
-|09b |  ||  |  |  |
-| 10 || | | | |
-| 11 ||  | |  | |
-| 12a |  |  |  ||  |
-| 12b | |  |  |  |  |
-| 13 |  | |  |  |  |
-| 14a | || |  | |
-| 14b |  | | |  |  |
-| 15a |  | |  | |
-| 15b | |  |  | | |
-| 16 |  | | |  | |
-| 17 |  | |  |  | |
-| 18a ||  |  | |  |
-| 18b | || |  | |
-| 19 ||  | |  |  |
-| 20 |  |  |  ||  |
-
-![Test Evidence]
-[Test 1.]()
-[Test 2.]()
-[Test 3.]()
-[Test 4.]()
-[Test 4a.]()
-[Test 5.]()
-[Test 6.]()
-[Test 7.]()
-[Test 8.]()
-[Test 9.]()
-[Test 10.]()
-[Test 11.]()
-[Test 12.]()
-[Test 13.](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS%20Testing/Image%20to%20RadioButton%20connection%201.png)
-[Test 14.]()
-[Test 15.]()
-[Test 16.]()
-[Test 17.]()
-[Test 18.]()
-[Test 19.]()
-[Test 20.]()
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
+*Completed*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Added images to match players choice.
-2. Add a class to contain all choices.
-3. When two people playing, the player's choices are visible to one another.
-4. Extend the game to include "lizard" and "Spock" options
-5. Added option to play either 2 humans or 1 human and 1 computer.
-6. Added a gameplay guide.
+1. Ex. Added images to match players choice.
+2. Ex. Add an enum to contain all choices.
+3. L. When two people playing, the player's choices are visible to one another.
+4. I. Extend the game to include "lizard" and "Spock" options
+5. Ex. Added option to play either 2 humans or 1 human and 1 computer.
+6. Ex. Added a gameplay guide.
