@@ -28,11 +28,11 @@ The application should:
 2. 2 Human Player Version       
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+!RPS_Game Use Case Diagram](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS_Game%20Use%20Case%20Diagram.jpg)
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-![RPS_Game Class Diagram](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS_Game%20Use%20Case%20Diagram.jpg)
+![RPS_Game Class Diagram](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS_Game%20Class%20Diagram.jpg)
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
