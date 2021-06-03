@@ -34,9 +34,11 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ## Game Class Diagram (20 marks)
 ![RPS_Game Class Diagram](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS_Game%20Class%20Diagram.jpg)
 ### Game Walkthrough (20 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
-*Completed*
+# Live walkthrough was completed, the screenshots below demonstrate the game.
+![Game Run](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS%20Testing/Game%20Run.png)
+![Game Play](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS%20Testing/Game%20Play.png)
+![Game Select](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS%20Testing/Game%20Select.png)
+![Game End](https://github.com/Tomkat3370/RPS_Game/blob/master/RPS_Game/Images/RPS%20Testing/Game%20End.png)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Ex. Added images to match players choice.
